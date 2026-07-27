@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Roopkatha Majumdar! 👋
+# Hi there, I'm Roopkatha Majumdar! 👋🏻
 
 ### 💻 Final-Year B.Tech CSE (AI & ML) Student @ MAKAUT
 
