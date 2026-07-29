@@ -6,7 +6,7 @@
     <img src="wave (1).gif" 
          alt="Waving hand animated gif"
          height= "30"
-         width="41" />
+         width="40" />
   I'm <a href="https://github.com/roopkathabuilds" target="_blank">Roopkatha Majumdar!</a>
   </h1>
 <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
