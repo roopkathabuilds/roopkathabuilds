@@ -7,7 +7,7 @@
          alt="Waving hand animated gif"
          height "45"
          width="45" />
-  I'm <a href="https://github.com/Subhasish18" target="_blank">Roopkatha Majumdar!</a>
+  I'm <a href="https://github.com/Subhasish18" >Roopkatha Majumdar!</a>
   </h1>
 <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
 </br>
