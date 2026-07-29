@@ -1,6 +1,17 @@
 <div align="center">
 
-# Hi there, I'm Roopkatha Majumdar! 👋🏻
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4a2b99&height=120&section=header" alt="header"/> 
+<h1 align="center">
+    Hi there, 
+    <img src="wave.gif" 
+         alt="Waving hand animated gif"
+         height "45"
+         width="45" />
+  I'm <a href="https://github.com/Subhasish18" target="_blank">Roopkatha Majumdar!</a>
+  </h1>
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+</br>
+
 
 ### 💻 B.Tech CSE (AI & ML) 
 
