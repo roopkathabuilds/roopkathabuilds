@@ -3,7 +3,7 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4a2b99&height=120&section=header" alt="header"/> 
 <h1 align="center">
     Hi there, 
-    <img src="wave(1).gif" 
+    <img src="wave (1).gif" 
          alt="Waving hand animated gif"
          height= "45"
          width="45" />
