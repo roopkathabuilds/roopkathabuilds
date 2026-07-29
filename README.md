@@ -2,7 +2,7 @@
 
 # Hi there, I'm Roopkatha Majumdar! 👋🏻
 
-### 💻 Final-Year B.Tech CSE (AI & ML) Student @ MAKAUT
+### 💻 B.Tech CSE (AI & ML) 
 
 *"Learning today, building tomorrow."*
 
