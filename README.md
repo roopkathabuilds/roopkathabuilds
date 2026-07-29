@@ -5,7 +5,7 @@
     Hi there, 
     <img src="wave (1).gif" 
          alt="Waving hand animated gif"
-         height= "45"
+         height= "41"
          width="45" />
   I'm <a href="https://github.com/roopkathabuilds" target="_blank">Roopkatha Majumdar!</a>
   </h1>
